@@ -33,19 +33,13 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 
 ---
 
-<div align="center">
-
-## ◈ PROJECTS
-
-<sub>SELECTED BUILDS / OPEN SOURCE & ACADEMIC WORK</sub>
-
-<br/><br/>
-
-</div>
-
-- [Daara HEJG](YOUR_DAARA_REPOSITORY)
-- [Academic Management System](YOUR_ACADEMIC_REPOSITORY)
-- [Kimozy](YOUR_KIMOZY_REPOSITORY)
+<<p align="center">
+  <img
+    src="assets/dashboard.svg"
+    width="100%"
+    alt="NEON.EXE GitHub Dashboard"
+  />
+</p>
 
 ---
 
