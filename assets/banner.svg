@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181825"/>
+      <stop offset=".52" stop-color="#242438"/>
+      <stop offset="1" stop-color="#1e1e2e"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="210" y1="70" x2="930" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89dceb"/>
+      <stop offset=".48" stop-color="#cba6f7"/>
+      <stop offset="1" stop-color="#f5c2e7"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89dceb" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#cba6f7"/>
+      <stop offset="1" stop-color="#f5c2e7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#cba6f7" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="330" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="330" fill="url(#bg)"/>
+    <rect width="1200" height="330" fill="url(#grid)"/>
+    <path d="M0 260L210 190L330 220L500 130L650 175L820 85L1000 125L1200 40" stroke="#89dceb" stroke-opacity=".12" stroke-width="2"/>
+    <path d="M0 278L220 208L340 238L510 148L660 193L830 103L1010 143L1200 58" stroke="#cba6f7" stroke-opacity=".1" stroke-width="1"/>
+    <circle cx="1000" cy="80" r="145" stroke="#cba6f7" stroke-opacity=".13"/>
+    <circle cx="1000" cy="80" r="112" stroke="#89dceb" stroke-opacity=".12" stroke-dasharray="5 9"/>
+    <circle cx="1000" cy="80" r="78" stroke="#f5c2e7" stroke-opacity=".12"/>
+    <path d="M875 80H1125M1000 -45V205" stroke="#cba6f7" stroke-opacity=".12"/>
+    <path d="M40 42H240M40 42V82M1160 288H960M1160 288V248" stroke="#89dceb" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M0 310H1200" stroke="url(#line)" stroke-width="2"/>
+    <path d="M54 104H112M54 112H84M1080 230H1146M1110 238H1146" stroke="#f5c2e7" stroke-opacity=".65" stroke-width="2"/>
+    <g opacity=".9">
+      <rect x="72" y="72" width="8" height="8" fill="#89dceb"/>
+      <rect x="88" y="72" width="8" height="8" fill="#cba6f7"/>
+      <rect x="104" y="72" width="8" height="8" fill="#f5c2e7"/>
+      <path d="M1080 52l8 8-8 8-8-8 8-8Z" stroke="#89dceb"/>
+      <path d="M1110 82l5 5-5 5-5-5 5-5Z" fill="#cba6f7"/>
+    </g>
+    <text x="76" y="143" fill="#a6adc8" font-family="monospace" font-size="13" letter-spacing="4">DEVELOPER PROFILE / 001</text>
+    <text x="70" y="207" fill="#cdd6f4" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="1">YOUR ALIAS</text>
+    <rect x="76" y="226" width="56" height="3" rx="1.5" fill="#89dceb" filter="url(#glow)"/>
+    <text x="76" y="258" fill="url(#neon)" font-family="monospace" font-size="17" letter-spacing="3">SOFTWARE ENGINEERING STUDENT</text>
+    <text x="76" y="292" fill="#6c7086" font-family="monospace" font-size="11" letter-spacing="2">BUILDING DIGITAL EXPERIENCES // CATPPUCCIN EDITION</text>
+    <g transform="translate(1040 245)">
+      <rect width="100" height="30" rx="4" fill="#313244" stroke="#585b70"/>
+      <circle cx="15" cy="15" r="4" fill="#a6e3a1"/>
+      <text x="27" y="19" fill="#cdd6f4" font-family="monospace" font-size="10" letter-spacing="1">ONLINE</text>
+    </g>
+  </g>
+</svg>

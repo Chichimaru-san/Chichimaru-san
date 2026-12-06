@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="115" viewBox="0 0 1200 115" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="115" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181825"/>
+      <stop offset=".5" stop-color="#313244"/>
+      <stop offset="1" stop-color="#181825"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0">
+      <stop stop-color="#89dceb" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#cba6f7"/>
+      <stop offset="1" stop-color="#f5c2e7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="115" rx="14" fill="url(#bg)"/>
+  <path d="M0 1H1200" stroke="url(#line)" stroke-width="2"/>
+  <path d="M42 28H92M42 28V43M1158 87H1108M1158 87V72" stroke="#89dceb" stroke-width="2"/>
+  <path d="M105 57H360M840 57H1095" stroke="#585b70" stroke-dasharray="3 7"/>
+  <text x="600" y="51" fill="#cba6f7" text-anchor="middle" font-family="monospace" font-size="17" letter-spacing="4">END OF TRANSMISSION</text>
+  <text x="600" y="77" fill="#a6adc8" text-anchor="middle" font-family="monospace" font-size="10" letter-spacing="2">KEEP CREATING // KEEP EXPLORING</text>
+  <circle cx="75" cy="77" r="3" fill="#f5c2e7"/>
+  <circle cx="1125" cy="38" r="3" fill="#89dceb"/>
+</svg>
