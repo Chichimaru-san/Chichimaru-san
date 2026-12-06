@@ -32,15 +32,6 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 </div>
 
 ---
-
-<<p align="center">
-  <img
-    src="assets/dashboard.svg"
-    width="100%"
-    alt="NEON.EXE GitHub Dashboard"
-  />
-</p>
-
 ---
 
 <div align="center">
