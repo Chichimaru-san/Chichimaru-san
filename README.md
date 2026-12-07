@@ -34,11 +34,11 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,flask,js,php,react,bootstrap,mysql,postgres,hibernate,maven,git,github,vscode,androidstudio&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,flask,js,php,react,bootstrap,mysql,postgres,hibernate,maven,git,github,vscode&theme=dark" />
 
 <br/><br/>
 
-<sub>˖⊹𖥔 Java · OOP · MVC · Swing · Hibernate ORM</sub>
+<sub>˖⊹𖥔 ~ 𖥔⊹˖</sub>
 
 <br/><br/>
 
