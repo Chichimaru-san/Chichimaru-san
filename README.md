@@ -15,9 +15,9 @@
 </div>
 
 Hey! I'm **Chichimaru**, a software engineering student with a passion for technology and building things.
-- Building now: a community teaching platform, quietly taking shape
-- Goal: to become a software architect
-- Open to: internships and freelance work
+- **Building now**: a teaching platform with flask, quietly taking shape
+- **Goal**: to become a software architect
+- **Open to**: internships and freelance work
 
  
 ---
@@ -36,7 +36,7 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,flask,js,php,react,bootstrap,mysql,postgres,hibernate,maven,git,github&theme=dark" />
 
-<br/>
+<br/><br/>
 
 <sub>˖⊹𖥔 ~ 𖥔⊹˖</sub>
 
