@@ -26,7 +26,7 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 
 ## ⬡ TECH STACK
 
-<sub>TOOLS · LANGUAGES · FRAMEWORKS</sub>
+<sub>LANGUAGES · FRAMEWORKS</sub>
 
 
 <div align="center">
@@ -34,9 +34,9 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,flask,js,php,react,bootstrap,mysql,postgres,hibernate,maven,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,flask,js,php,react,bootstrap,mysql,postgres,hibernate,maven,git,github&theme=dark" />
 
-<br/><br/>
+<br/>
 
 <sub>˖⊹𖥔 ~ 𖥔⊹˖</sub>
 
