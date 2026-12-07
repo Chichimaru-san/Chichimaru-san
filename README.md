@@ -28,6 +28,7 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 
 <sub>TOOLS · LANGUAGES · FRAMEWORKS</sub>
 
+
 <div align="center">
 
 <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
@@ -37,9 +38,12 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 
 <br/><br/>
 
+<sub>˖⊹𖥔 Java · OOP · MVC · Swing · Hibernate ORM</sub>
+
 <br/><br/>
 
 </div>
+
 
 ---
 
