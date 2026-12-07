@@ -33,24 +33,7 @@ Hey! I'm **Chichimaru**, a software engineering student with a passion for techn
 <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 <br/><br/>
 
-![C](https://img.shields.io/badge/C-313244?style=flat-square&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C++-313244?style=flat-square&logo=cplusplus&logoColor=659AD2)
-![Java](https://img.shields.io/badge/Java-313244?style=flat-square&logo=openjdk&logoColor=F89820)
-![Python](https://img.shields.io/badge/Python-313244?style=flat-square&logo=python&logoColor=FFE873)
-![JavaScript](https://img.shields.io/badge/JavaScript-313244?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-313244?style=flat-square&logo=php&logoColor=777BB4)
-![SQL](https://img.shields.io/badge/SQL-313244?style=flat-square&logo=postgresql&logoColor=89B4FA)
-![Flask](https://img.shields.io/badge/Flask-313244?style=flat-square&logo=flask&logoColor=FFFFFF)
-![React](https://img.shields.io/badge/React-313244?style=flat-square&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-313244?style=flat-square&logo=bootstrap&logoColor=7952B3)
-![Hibernate](https://img.shields.io/badge/Hibernate-313244?style=flat-square&logo=hibernate&logoColor=59666C)
-![Maven](https://img.shields.io/badge/Maven-313244?style=flat-square&logo=apachemaven&logoColor=C71A36)
-![Swing](https://img.shields.io/badge/Swing-313244?style=flat-square&logo=openjdk&logoColor=F89820)
-![MySQL](https://img.shields.io/badge/MySQL-313244?style=flat-square&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-313244?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Git](https://img.shields.io/badge/Git-313244?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-313244?style=flat-square&logo=github&logoColor=FFFFFF)
-<!-- ![Android Studio](https://img.shields.io/badge/Android_Studio-313244?style=flat-square&logo=androidstudio&logoColor=3DDC84) -->
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,flask,js,php,react,bootstrap,mysql,postgres,hibernate,maven,git,github,vscode,androidstudio&theme=dark" />
 
 <br/><br/>
 
